@@ -1,0 +1,11 @@
+.env
+venv/
+.venv/
+__pycache__/
+models/
+test_images/
+*.onnx
+*.safetensors
+*.ckpt
+*.pkl
+*.db
